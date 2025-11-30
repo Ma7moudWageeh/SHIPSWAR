@@ -1,0 +1,32 @@
+SHIPS WAR – RUN GUIDE
+=====================
+
+REQUIREMENTS
+------------
+- TASM (Turbo Assembler)
+- TLINK
+- DOSBox
+
+SETUP (DOSBOX)
+--------------
+1. Open DOSBox.
+2. Mount project folder:
+     mount c C:\Path\To\Ships-War
+3. Switch to the mounted drive:
+     c:
+
+BUILD STEPS
+-----------
+1. Assemble:
+     tasm ships.asm
+2. Link:
+     tlink ships.obj
+3. Run:
+     ships.exe
+
+GAME INPUT
+----------
+- Coordinate format: A1, B4, G7
+- Letters: A–G
+- Numbers: 1–7
+- Case-insensitive

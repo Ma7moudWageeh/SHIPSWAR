@@ -1,0 +1,23 @@
+Technical Documentation
+
+OVERVIEW
+--------
+Ships War is a turn-based grid game written in 8086 Assembly using TASM syntax.
+All game logic, I/O, and rendering rely on BIOS and DOS interrupts.
+
+ARCHITECTURE
+------------
+Components:
+- Player Grid (7x7)
+- Computer Grid (7x7)
+- Display Buffer for Computer Grid
+- Score Counters
+- Move History Storage
+- Input Handler
+- Random Position Generator
+
+MEMORY LAYOUT
+-------------
+userGrid   db 49 dup('F')   ; Player ship placement
+compGrid   db 49 dup('F')   ; Computer ship placement
+compDisp   db 49 dup(' ')   ; What the player sees of the enemy grid
